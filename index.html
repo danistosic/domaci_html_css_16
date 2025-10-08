@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Responsive Bootstrap Layout</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light text-center">
+
+  <!-- Glavni kontejner -->
+  <div class="container bg-success text-light my-5 p-0 rounded shadow-sm">
+
+    <!-- Zaglavlje -->
+    <div class="d-flex flex-column justify-content-center align-items-center py-5" style="height:200px;">
+      <h2 class="fs-3 fs-md-2">Highly experienced web developer</h2>
+      <button type="button" class="btn btn-dark mt-3" data-bs-toggle="modal" data-bs-target="#aboutModal">
+        About me!
+      </button>
+    </div>
+
+    <!-- Sredina -->
+    <div class="row g-0">
+      <div class="col-12 col-md-6 bg-warning-subtle d-flex align-items-center justify-content-center" style="height:200px;">
+        <h4 class="text-dark m-0">HTML/CSS</h4>
+      </div>
+      <div class="col-12 col-md-6 bg-dark d-flex align-items-center justify-content-center" style="height:200px;">
+        <h4 class="m-0">JavaScript</h4>
+      </div>
+    </div>
+
+    <!-- Podnozje -->
+    <div class="bg-success d-flex justify-content-center align-items-center" style="height:200px;">
+      <h4 class="m-0">PHP</h4>
+    </div>
+  </div>
+
+  <!-- button sa tekstom -->
+  <div class="modal fade" id="aboutModal" tabindex="-1" aria-labelledby="aboutModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title text-dark fw-bold" id="aboutModalLabel">Pozdrav!</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body text-dark">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+          Excepteur harum porro enim exercitationem autem illo similique 
+          maxime necessitatibus nobis, tenetur, alias cum earum fugiat! 
+          Voluptates cum nulla aliquam velit.
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-bs-dismiss="modal">OK 🙂</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
